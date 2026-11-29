@@ -164,6 +164,10 @@ do
             VIDEO_QUALITY="720"
             ;;
 
+        MP41080P)
+            VIDEO_QUALITY="1080"
+            ;;
+
         esac
 
         echo "Converting $SOURCE using preset $PRESET ..."
